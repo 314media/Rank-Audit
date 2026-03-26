@@ -1,0 +1,5 @@
+{
+  "name": "Local SEO Expert",
+  "description": "A professional tool for small businesses to analyze their local search presence, identify SEO opportunities, and get actionable geo-optimization advice.",
+  "requestFramePermissions": ["geolocation"]
+}
